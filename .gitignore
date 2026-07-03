@@ -1,7 +1,9 @@
 .dart_tool/
 build/
 android/.gradle/
+android/app/build/
 *.keystore
+*.jks
 !.env.example
 .env*
 .DS_Store
